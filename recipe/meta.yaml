@@ -3,7 +3,7 @@
 
 package:
   name: r-freesurferformats
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 60aa2d71e7454addd93c4b28cf01d6390454f826276223a8de859ae48913fa08
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
